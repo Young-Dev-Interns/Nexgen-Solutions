@@ -1,0 +1,16 @@
+# Project Specific
+/vendor/          # Composer dependencies
+/temp/            # Any temporary files (if you create this folder)
+/cache/           # Cache files
+
+# Environment/Private
+*.sql             # Database backups (NEVER commit live passwords/data)
+/includes/config/config.php # Keep database credentials private! (Highly Recommended)
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor Files
+.vscode/
+.idea/

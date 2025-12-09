@@ -1,0 +1,13 @@
+{
+    "name": "Nextgen Solutions",
+    "description": "A custom PHP, HTML, CSS, JS website with structured practice.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "includes/classes/",
+            "Functions\\": "includes/functions/"
+        }
+    }
+}
